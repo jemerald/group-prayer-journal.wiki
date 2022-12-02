@@ -1,6 +1,6 @@
 # Entity relationship
 
-[![ER diagram](https://www.plantuml.com/plantuml/png/ZP0nRaCX44JxFGLr9EvWftEg5Ca1LkpgUoFWMyjIMFwvUp2EvP1Gf69636_4x8gXMaqHE9lOsRqNLdS1vvwSK3kyxpfZOlY4U-fLySpwibRD62VnsYW7UhoyYg2CnhItFvmtr8LjWlcu5VoVT31E4uxrWcyCSGag9vCrtpmQF_CYkO3hPX_2cavHof7fTmDDwD9AxsoqFbDVSTkyod8qlrt6mM1mrroB35l0JpC4-XVX8OTBWXrdgYb-0G00)](https://www.plantuml.com/plantuml/uml/ZP0nRaCX44JxFGLr9EvWftEg5Ca1LkpgUoFWMyjIMFwvUp2EvP1Gf69636_4x8gXMaqHE9lOsRqNLdS1vvwSK3kyxpfZOlY4U-fLySpwibRD62VnsYW7UhoyYg2CnhItFvmtr8LjWlcu5VoVT31E4uxrWcyCSGag9vCrtpmQF_CYkO3hPX_2cavHof7fTmDDwD9AxsoqFbDVSTkyod8qlrt6mM1mrroB35l0JpC4-XVX8OTBWXrdgYb-0G00)
+[![ER diagram](https://www.plantuml.com/plantuml/png/ZP5DJiCm48NtFeNNIBv3owwiMC01BC-G3l9FDHuBLGbtnqwfWgahTPLvofllPLvsMInB2LvX59ApVi_8UbPQFsc2-Z1cdQCDgBxLrVNAzepyaWf7wmVsKYa7s3RRu1Yj8EpbXlDcUK8PO3ul0O-J3e9Xm94ru1S3c1tJIIZ5YwwiPvmevYgRs3kNmibJFYByJu01dMhebMtbRaqLYpdhkR-ihykOjht-WsKnaBwYMUOUephLR4pJKQglQrFz5Ssr6Lf9QXkxbp0Exs-u_GIF7tBFlCC89VWV)](https://www.plantuml.com/plantuml/uml/ZP5DJiCm48NtFeNNIBv3owwiMC01BC-G3l9FDHuBLGbtnqwfWgahTPLvofllPLvsMInB2LvX59ApVi_8UbPQFsc2-Z1cdQCDgBxLrVNAzepyaWf7wmVsKYa7s3RRu1Yj8EpbXlDcUK8PO3ul0O-J3e9Xm94ru1S3c1tJIIZ5YwwiPvmevYgRs3kNmibJFYByJu01dMhebMtbRaqLYpdhkR-ihykOjht-WsKnaBwYMUOUephLR4pJKQglQrFz5Ssr6Lf9QXkxbp0Exs-u_GIF7tBFlCC89VWV)
 
 # Tables
 
@@ -10,7 +10,13 @@ See [Next Auth](https://next-auth.js.org/adapters/models)
 
 ## PrayerJournal
 
-Represents a prayer journal, which is owned by one user and can be (in the future) shared to other users
+Represents a prayer journal, which is owned by one user and can be shared to other users
+
+- `userId` - the user who created (and thus owns) the prayer journal
+
+## PrayerJournalAccess
+
+Records of additional users who has access to the prayer journal
 
 ## PrayerTarget
 
