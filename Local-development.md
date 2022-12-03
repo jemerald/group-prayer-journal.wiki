@@ -20,3 +20,8 @@ You can either setup a local MYSQL server, or connect to database instance on Pl
 1. Set `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` to valid values in the developer. You can create your own in [Google developer console](https://console.cloud.google.com/apis/credentials), just make sure that the Authorized JavaScript origins and Authorized redirect URIs are configured correctly
    ![image](https://user-images.githubusercontent.com/9168432/204386698-92f150a4-6ade-45bf-9877-feeebbccc937.png)
 
+## Unsplash
+
+1. Register as a developer at [Unsplash](https://unsplash.com/developers)
+1. Create an demo application (free)
+1. Set UNSPLASH_ACCESS_KEY` to the access key of the demo application
