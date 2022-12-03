@@ -1,6 +1,6 @@
 # Entity relationship
 
-[![ER diagram](https://www.plantuml.com/plantuml/png/ZP5DJiCm48NtFeNNIBv3owwiMC01BC-G3l9FDHuBLGbtnqwfWgahTPLvofllPLvsMInB2LvX59ApVi_8UbPQFsc2-Z1cdQCDgBxLrVNAzepyaWf7wmVsKYa7s3RRu1Yj8EpbXlDcUK8PO3ul0O-J3e9Xm94ru1S3c1tJIIZ5YwwiPvmevYgRs3kNmibJFYByJu01dMhebMtbRaqLYpdhkR-ihykOjht-WsKnaBwYMUOUephLR4pJKQglQrFz5Ssr6Lf9QXkxbp0Exs-u_GIF7tBFlCC89VWV)](https://www.plantuml.com/plantuml/uml/ZP5DJiCm48NtFeNNIBv3owwiMC01BC-G3l9FDHuBLGbtnqwfWgahTPLvofllPLvsMInB2LvX59ApVi_8UbPQFsc2-Z1cdQCDgBxLrVNAzepyaWf7wmVsKYa7s3RRu1Yj8EpbXlDcUK8PO3ul0O-J3e9Xm94ru1S3c1tJIIZ5YwwiPvmevYgRs3kNmibJFYByJu01dMhebMtbRaqLYpdhkR-ihykOjht-WsKnaBwYMUOUephLR4pJKQglQrFz5Ssr6Lf9QXkxbp0Exs-u_GIF7tBFlCC89VWV)
+[![ER diagram](https://www.plantuml.com/plantuml/png/TP5DJiCm48NtFeNNIBb3owwiMD03M9uXDV9FDHw3geIxCqwfWecpoZpby_VYoI6p8Ix1Aupi-ARF6KbFIkidxK0Umx3CqGHKt-f1lPAv8RsaGj7u3bx4SeBrP1qieM648qkowLE0O4OyazzutmoDo1tjnxrmrxmndHX3nyDBmQy6C5joLtOfthEudd5qCKkiuMXj2bVlyWNXVmDqx4vA7sx3ksiJBUQif_PcxVh4AAUNVpBF0wIlECnJgr5DgXYvySB2DTjKVqEbLg0kIQrZynBwvUqTjf_WyPttu0D6AC7_0000)](https://www.plantuml.com/plantuml/uml/TP5DJiCm48NtFeNNIBb3owwiMD03M9uXDV9FDHw3geIxCqwfWecpoZpby_VYoI6p8Ix1Aupi-ARF6KbFIkidxK0Umx3CqGHKt-f1lPAv8RsaGj7u3bx4SeBrP1qieM648qkowLE0O4OyazzutmoDo1tjnxrmrxmndHX3nyDBmQy6C5joLtOfthEudd5qCKkiuMXj2bVlyWNXVmDqx4vA7sx3ksiJBUQif_PcxVh4AAUNVpBF0wIlECnJgr5DgXYvySB2DTjKVqEbLg0kIQrZynBwvUqTjf_WyPttu0D6AC7_0000)
 
 # Tables
 
@@ -13,6 +13,7 @@ See [Next Auth](https://next-auth.js.org/adapters/models)
 Represents a prayer journal, which is owned by one user and can be shared to other users
 
 - `userId` - the user who created (and thus owns) the prayer journal
+- `coverImageUrl` - cover photo (sourced from Unsplash) for the prayer journal, to help user quickly identify the journal
 
 ## PrayerJournalAccess
 
@@ -28,6 +29,7 @@ Represents a definite item or goal to pray for the prayer target
 
 - `dataBegins` - when did the group started to pray for this item
 - `dateAccomplished` - when was the prayer item answered
+- `accomplishedNotes` - optional notes that can be added when the prayer item is accomplished
 
 ## Prayed
 
