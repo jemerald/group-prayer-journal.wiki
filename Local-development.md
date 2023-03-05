@@ -25,3 +25,10 @@ You can either setup a local MYSQL server, or connect to database instance on Pl
 1. Register as a developer at [Unsplash](https://unsplash.com/developers)
 1. Create an demo application (free)
 1. Set UNSPLASH_ACCESS_KEY` to the access key of the demo application
+
+# Making database schema changes
+
+1. Update file `prisma\schema.prisma` with new data model
+2. Stop dev server if it is running
+3. Run `npx prisma db push` - this would push the data model changes to database, and generate TypeScript models
+4. Restart dev server
