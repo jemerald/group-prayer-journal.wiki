@@ -8,15 +8,10 @@ cp .env.example .env
 
 ## Database
 
-You can either setup a local MYSQL server, or connect to database instance on PlanetScale
+You can either setup a local MYSQL server, or connect to the live database instance on Aiven
 
-1. Install PlanetScale CLI https://github.com/planetscale/cli#windows
-1. Use the CLI as a database proxy: https://planetscale.com/docs/tutorials/connect-any-application#option-2-connect-using-the-planetscale-proxy
-   ```sh
-   pscale auth login
-   pscale connect gppj
-   ```
-1. Configure `DATABASE_URL='mysql://root@127.0.0.1:3306/gppj'`
+1. Login to https://console.aiven.io/ and copy the connection string (`Service URI`)
+1. Configure `DATABASE_URL` in `.env` file
 
 ## Next Auth
 
