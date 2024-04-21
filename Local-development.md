@@ -8,10 +8,7 @@ cp .env.example .env
 
 ## Database
 
-You can either setup a local MYSQL server, or connect to the live database instance on Aiven
-
-1. Login to https://console.aiven.io/ and copy the connection string (`Service URI`)
-1. Configure `DATABASE_URL` in `.env` file
+Start local MYSQL server with `docker compose up -d --wait`
 
 ## Next Auth
 
@@ -31,3 +28,11 @@ You can either setup a local MYSQL server, or connect to the live database insta
 2. Stop dev server if it is running
 3. Run `npx prisma db push` - this would push the data model changes to database, and generate TypeScript models
 4. Restart dev server
+
+## Deploy database schema changes
+
+2 databases are hosted by Aiven - `devdb` and `proddb`
+
+1. Login to https://c1. onsole.aiven.io/ and copy the connection string (Service URI)
+1. Update `DATABASE_URL` in .env file
+1. Run `npx prisma db push`
