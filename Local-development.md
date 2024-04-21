@@ -33,6 +33,6 @@ Start local MYSQL server with `docker compose up -d --wait`
 
 2 databases are hosted by Aiven - `devdb` and `proddb`
 
-1. Login to https://c1. onsole.aiven.io/ and copy the connection string (Service URI)
+1. Login to https://console.aiven.io/ and copy the connection string (Service URI)
 1. Update `DATABASE_URL` in .env file
 1. Run `npx prisma db push`
