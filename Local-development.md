@@ -17,7 +17,9 @@ Start local MYSQL server with `docker compose up -d --wait`
 
    ![image](https://user-images.githubusercontent.com/9168432/204386698-92f150a4-6ade-45bf-9877-feeebbccc937.png)
 
-## Unsplash
+## Unsplash (optional)
+
+Set this to enable Journal cover photo feature
 
 1. Register as a developer at [Unsplash](https://unsplash.com/developers)
 1. Create an demo application (free)
